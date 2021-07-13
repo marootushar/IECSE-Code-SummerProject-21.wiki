@@ -1,4 +1,4 @@
-Welcome to the IECSE Code Summer Project 2020! This summer we plan to explore various data structures like Linked Lists, Stacks, Queues, Heaps, Graphs and other related topics.
+Welcome to the IECSE Code Summer Project 2021! This summer we plan to explore various data structures like Linked Lists, Stacks, Queues, Binary Trees, Graphs and other related topics.
 
 We will have two tracks, Level-1 and Level-2. In Level-1, we strongly advise you to not use inbuilt classes for solving questions. Level-1 questions are easy and we expect you to write your own functions to do the required operations.
 
