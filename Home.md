@@ -6,5 +6,5 @@ Level-2 would be general questions that would require the use of the data struct
 
 The links to the contests are:
 
-Level 1 : link1 <br>
-Level 2 : link2
+Level 1 Questions: https://www.hackerrank.com/iecse-summer-code21</br>
+Level 2 Questions: https://www.hackerrank.com/iecse-summer-code21-level-2
