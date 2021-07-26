@@ -15,6 +15,8 @@ Here's some terminologies used in trees:
 
 ## Structure of a Tree
 
+### Node Representation 
+
 To understand the structure of a tree, you need to understand the structure of a node of the tree, since a tree is just a collection of nodes where each node can point to maximum 2 elements.
 
 ```cpp
@@ -27,6 +29,14 @@ struct Node
 ```
 
 As you can see, the structure is quite similar to that of a node in a linked list. The only difference is instead of pointing to one element, it can point to two elements. Taking the previous example, the node with data = 2, has it's left pointer pointing to node with data = 7 and right pointer to node with data = 5. Similarly node with data = 9 has it's left pointer pointing to node with data = 4 and right pointer points to null. From this you can easily deduce that leaf nodes have both the pointers set to NULL.
+
+### Array  Representation
+
+We'll be dealing with the node representation mostly, but the array representation is also used sometimes. 
+If the root of the tree is located at index 0, left child is represented by the index 2*i + 1, and right child is represented by index 2*i + 2. 
+If the root of the tree is located at index 1, left child will be at index 2*i and right child at index 2*i + 1. 
+You can use -1 to represent NULL nodes.
+{1, 2, -1} represents a tree whose root is 1, left child of root is 2, and the right child is NULL.
 
 ## Inserting into a Binary Tree
 
