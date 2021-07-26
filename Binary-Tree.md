@@ -32,10 +32,10 @@ As you can see, the structure is quite similar to that of a node in a linked lis
 
 ### Array  Representation
 
-We'll be dealing with the node representation mostly, but the array representation is also used sometimes. 
-If the root of the tree is located at index 0, left child is represented by the index 2*i + 1, and right child is represented by index 2*i + 2. 
-If the root of the tree is located at index 1, left child will be at index 2*i and right child at index 2*i + 1. 
-You can use -1 to represent NULL nodes.
+We'll be dealing with the node representation mostly, but the array representation is also used sometimes.     
+If the root of the tree is located at index 0, left child is represented by the index 2\*i + 1, and right child is represented by index 2\*i + 2.     
+If the root of the tree is located at index 1, left child will be at index 2\*i and right child at index 2\*i + 1.    
+You can use -1 to represent NULL nodes.    
 {1, 2, -1} represents a tree whose root is 1, left child of root is 2, and the right child is NULL.
 
 ## Inserting into a Binary Tree
